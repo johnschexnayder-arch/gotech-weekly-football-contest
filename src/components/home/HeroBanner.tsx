@@ -87,8 +87,8 @@ export default function HeroBanner({
       {/* Desktop background */}
       <div className="absolute inset-0 hidden lg:block">
         <Image
-          src="/images/Final Week Fireworks End Zone.png"
-          alt="GOTECH Final Week Fireworks Football Field"
+          src="/images/Thanks for Playing Endzone.png"
+          alt="GOTECH Thanks for Playing Endzone"
           fill
           priority
           sizes="100vw"
@@ -162,8 +162,8 @@ export default function HeroBanner({
         {/* Mobile football image */}
         <div className="relative mx-3 aspect-[1939/811] overflow-hidden rounded-2xl border border-yellow-400/20">
           <Image
-            src="/images/Final Week Fireworks End Zone.png"
-            alt="GOTECH Final Week Fireworks Football Field"
+            src="/images/Thanks for Playing Endzone.png"
+            alt="GOTECH Thanks for Playing Endzone"
             fill
             sizes="calc(100vw - 24px)"
             className="object-contain"
